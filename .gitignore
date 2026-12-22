@@ -16,3 +16,7 @@ data/
 # OS
 .DS_Store
 Thumbs.db
+
+# Word documents (not tracked in Git)
+Ambula_Project_FR.docx
+Ambula_Project.docx
