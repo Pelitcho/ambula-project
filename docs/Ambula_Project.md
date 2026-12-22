@@ -3,7 +3,7 @@
 # Ambula Project
 ## Work plan — Phase 1: simulation on Jetson Nano
 
-**Author:** Hippolyte
+**Author:** Hippolyte INTHIVONG
 **Date:** 22 December 2026
 **Version:** 1.0
 **Technical code name:** `ambula`
