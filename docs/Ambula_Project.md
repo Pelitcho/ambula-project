@@ -111,9 +111,13 @@ sudo apt update && sudo apt upgrade -y
 3. Increase swap to 4 GB for compilation.
 
 ```bash
-sudo apt install dphys-swapfile
-sudo nano /etc/dphys-swapfile   # CONF_SWAPSIZE=4096
-sudo reboot
+sudo fallocate -l 4G /mnt/4GB.swap
+sudo chmod 600 /mnt/4GB.swap
+sudo mkswap /mnt/4GB.swap
+sudo swapon /mnt/4GB.swap
+
+# Permanent swap
+echo '/mnt/4GB.swap swap swap defaults 0 0' | sudo tee -a /etc/fstab
 ```
 
 4. Install the compilation dependencies.
