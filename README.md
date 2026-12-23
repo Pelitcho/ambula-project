@@ -15,9 +15,9 @@ lower-limb paralysis.
 | Step | Status |
 |---|---|
 | 0 — Framing and safety | ✅ done |
-| 1 — Prepare the Jetson Nano | ⬜ To do |
-| 2 — PiEEG-server in simulation mode | ⬜ To do |
-| 3 — EEG basics | ⬜ To do |
+| 1 — Prepare the Jetson Nano | ✅ done |
+| 2 — PiEEG-server in simulation mode | ✅ done |
+| 3 — EEG basics | 🟨 in progress |
 | 4 — Public dataset | ⬜ To do |
 | 5 — Preprocessing | ⬜ To do |
 | 6 — Feature extraction | ⬜ To do |
